@@ -1,0 +1,10 @@
+{
+    "published": {
+        "signature": "templatename-1.0.1-pl",
+        "id": "990667f7-35a3-45b2-9896-fb48819e6172",
+        "sha256": "83471c426f3cadea3ce8dc9465e71a2c42a8eaa3886821a49882981097906d69",
+        "name": "templateName"
+    },
+    "needs": [],
+    "defaults": {}
+}
