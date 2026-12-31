@@ -1,0 +1,9 @@
+==templateName 1.0.2-pl==
+- Return blank when there is no such template, instead of stopping the page with an error. In an output modifier MODX then shows the ID itself, for example 0 for a page with no template
+- Tested on MODX 2.8.10 and MODX 3, with PHP 7.4 to 8.5
+
+==templateName 1.0.1-pl==
+-simpler version of code submitted by Vadiok
+
+==templateName 1.0.0-pl==
+-inital release
